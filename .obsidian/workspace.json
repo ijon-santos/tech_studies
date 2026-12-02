@@ -1,0 +1,273 @@
+{
+  "main": {
+    "id": "807acb1520002e5f",
+    "type": "split",
+    "children": [
+      {
+        "id": "a864d681eb81eb50",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dcdb450c1584f3ea",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Python.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Python"
+            }
+          },
+          {
+            "id": "b4ce62eef081325c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bibliotecas Python.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bibliotecas Python"
+            }
+          },
+          {
+            "id": "b04699c928bc597c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e1fea0150837e7e6",
+    "type": "split",
+    "children": [
+      {
+        "id": "cc0f46526f9443da",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ead8155c1ab672bf",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "a486c7c009fbafd7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "Java",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "49cf33079e0fb87e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "86fe26bd6c86f94d",
+    "type": "split",
+    "children": [
+      {
+        "id": "6998003334c27c7a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ea8df1510e9f5150",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "comutação.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "comutação"
+            }
+          },
+          {
+            "id": "3adf79f90fa831c6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Sem título.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para Sem título"
+            }
+          },
+          {
+            "id": "f2babc6753af848b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Sem título.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para Sem título"
+            }
+          },
+          {
+            "id": "1e859d8963de86be",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c6eb5d407a3bb16c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Sem título.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Sem título"
+            }
+          },
+          {
+            "id": "7fafe32493edaa10",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "b04699c928bc597c",
+  "lastOpenFiles": [
+    "Java.md",
+    "Laços de repetição em Python.md",
+    "Python.md",
+    "Desvio condicional em Python.md",
+    "Linguagem de Máquina.md",
+    "Linguagens de Programação.md",
+    "Linguagem Intermediária.md",
+    "ENIAC.md",
+    "John von Neumann.md",
+    "CPython.md",
+    "mypy.md",
+    "O protocolo de iteração.md",
+    "range.md",
+    "range().md",
+    "lista.md",
+    "list().md",
+    "tuple().md",
+    "str().md",
+    "Laços de Repetição em Java.md",
+    "LLMs.md",
+    "Embeddings.md",
+    "NLP (Natural Language Processing).md",
+    "Transformers.md",
+    "Inteligência Artificial.md",
+    "PARRY.md",
+    "Stanford University.md",
+    "API",
+    "HTTP",
+    "Pasted image 20260418153547.png",
+    "Pasted image 20260418153357.png",
+    "Pasted image 20260418112457.png",
+    "Pasted image 20260418112434.png",
+    "Pasted image 20260418112344.png",
+    "Pasted image 20260416180948.png",
+    "Pasted image 20260416180919.png",
+    "Pasted image 20260416180901.png",
+    "Pasted image 20260416180821.png",
+    "Superclasse/Classe Concreta",
+    "Superclasse",
+    "Getters",
+    "Kotlin",
+    "PL",
+    "Compilador",
+    "profile",
+    "Pasted image 20251105135157.png",
+    "TCP"
+  ]
+}

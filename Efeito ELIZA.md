@@ -1,0 +1,1 @@
+Fenômeno psicológico de antropomorfizar computadores.
